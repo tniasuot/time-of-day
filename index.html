@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Time of Day Assignment</title>
+  </head>
+  <body>
+    <!-- Page Title -->
+    <h1>Time of day Webpage</h1>
+
+    <!-- Student and Course Information -->
+    <ul>
+      <li>Caleb Toussaint</li>
+      <li>COP 4813 - Web Application Programming</li>
+      <li>Computer Science</li>
+    </ul>
+
+    <!-- Description of functionality -->
+    <p>This web page changes color based on the time of day</p>
+    <p>Morning (6:01am - 12pm): Yellow</p>
+    <p>Afternoon (12:01pm - 6pm): Orange</p>
+    <p>Evening (6:01pm - 9pm): Dark Blue</p>
+    <p>Night (9:01pm - 6am): Dark Grey</p>
+
+    <!-- Javascript that changes the background based on time -->
+    <script>
+      function setBackground() {
+        const hour = new Date().getHours();
+
+        if (hour >= 6 && hour < 12) {
+          // Morning
+          document.body.style.backgroundColor = "#FFDE21";
+        } else if (hour >= 12 && hour < 18) {
+          // Afternoon
+          document.body.style.backgroundColor = "#FFA500";
+        } else if (hour >= 18 && hour < 21) {
+          // Evening
+          document.body.style.backgroundColor = "#00008B";
+          document.body.style.color = "#FFFFFF";
+        } else {
+          // Night
+          document.body.style.backgroundColor = "#232424";
+          document.body.style.color = "#FFFFFF";
+        }
+      }
+
+      // Run on page load
+      setBackground();
+    </script>
+  </body>
+</html>
